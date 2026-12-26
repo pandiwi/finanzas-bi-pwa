@@ -1,4 +1,4 @@
-const CACHE_NAME = 'finanzas-bi-pwa-v1';
+const CACHE_NAME = 'finanzas-bi-pwa-v2';
 const PRECACHE_URLS = [
   './',
   './index.html',
