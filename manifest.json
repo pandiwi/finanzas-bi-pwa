@@ -1,0 +1,20 @@
+{
+  "name": "FinanzasBI — Finanzas Personales Offline",
+  "short_name": "FinanzasBI",
+  "description": "Aplicación PWA 100% offline para registrar gastos desde WhatsApp y analizarlos en un tablero BI.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0f172a",
+  "theme_color": "#4f46e5",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
